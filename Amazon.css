@@ -1,0 +1,1210 @@
+.nav_bar{
+    height:50px;
+    color:white;
+
+    background-color: #131921;
+    position:fixed;
+    top:1px;
+    left:0px;
+    right:0px;
+    display:flex;
+
+    justify-content:space-between;
+
+    z-index: 01;
+
+}
+
+.logo{
+
+    height:37px;
+    width:100px;
+    background-image: url("Amazon-logo.png");
+    background-size:cover;
+    margin-top:7px;
+    margin-bottom: 7px;
+    left: 5px;
+    right:1px;
+    margin-left:5px;
+    display:inline-block;
+    border: 0px solid #131921;
+}
+.logo:hover{
+
+    border:1px solid white;
+    border-radius: 3px;
+}
+
+.loc{
+    margin-top:7px;
+    margin-bottom: 7px;   
+    height:40px;
+    width:100px;
+    left: 10px;
+    right:1px;
+    display:inline-block;
+    color:white;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 12px;
+    margin-left: 15px;
+    border: 0px solid #131921;
+}
+
+.loc:hover{
+    border:1px solid white;
+    border-radius: 3px;
+
+
+}
+
+
+#opt{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ;
+    color: white;
+    background-color: #131921;
+    border:none;
+}
+
+.search-amazon{ 
+    margin-top:7px;
+    margin-bottom: 7px;
+    height:35px;
+    width:790px;
+    margin-top:5px;
+    margin-bottom: 5px;
+    margin-left:5px;
+    margin-right:5px;
+    border-radius: 5px;
+    display: flex;
+    background-color:#26ed0c;
+
+
+}
+
+.s1{
+    height:35px;
+    width:50px;
+    text-align: center;
+    background-color:#e6dce5 ;
+    border-radius: 5px;
+}
+
+.search-input{
+    height:29px;
+    width:710px;
+   
+}
+.search-input:active{
+    border:#26ed0c;
+}
+
+.search-amazon:hover{
+
+    border:2px solid #26ed0c;
+    border-radius: 3px;
+}
+
+.glass{
+    height:35px;
+    width:30px;
+    color:#131921;
+    background-color:#26ed0c;
+    text-align: center;
+    border-radius: 5px;
+
+
+}
+
+.glass:active{
+    background-color: #2dc918;
+}
+
+#g1{
+    margin-top:5px;
+    text-align: center;
+
+}
+
+.country1{
+    margin-top:5px;
+    margin-bottom: 7px;
+    margin-left:15px;
+    height:40px;
+    width:70px;
+    background-color: #131921;
+    color:white;
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+
+.country1:hover{
+    border:1px solid white;
+    border-radius: 3px;
+}
+
+.s5{
+    color: white;
+    background-color:#131921;
+    width:70px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ;
+    border:none;
+    font-size: 15px;
+}
+
+#flag{
+    margin-top:5px;
+    height:13px;
+    width:20px;
+  
+}
+
+
+.nav-sign-in{  
+    margin-top:7px;
+    margin-bottom: 7px; 
+     height:40px;
+    width:110px;
+
+    margin-left:15px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ;
+    font-size:14px;
+    text-align: center;
+    align-items:center ;
+  
+
+
+
+}
+
+.sign1{   
+    margin-top:7px;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size:10px;
+
+}
+
+.nav-sign-in:hover{
+    border:1px solid white;
+    border-radius: 3px;
+
+}
+
+.anchor{
+    text-decoration: none;
+    color:white;
+}
+
+
+.retur{    
+    margin-top:7px;
+    margin-bottom: 7px;
+    height:38px;
+    width:80px;
+
+    margin-left:15px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ;
+    font-size:15px;
+    text-align: center;
+    align-items:center ;
+
+
+
+}
+
+.ret{   
+    margin-top:5px;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size:10px;
+
+}
+
+.retur:hover{
+    border:1px solid white;
+    border-radius: 3px;
+
+}
+
+
+.crt{
+    margin-top:7px;
+    margin-bottom: 7px;
+    height:40px;
+    width:80px;
+
+    margin-left:15px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ;
+    font-size:15px;
+  
+  
+}
+
+.crt:hover{
+    border:1px solid white;
+    border-radius: 3px;
+
+}
+
+.crt-logo{
+    margin-top:5px;
+
+    height:30px;
+    width:40px;
+}
+
+.nav-bar-down{
+    height:47px;
+    color:white;
+
+    background-color: #032d33;
+    position:fixed;
+    top:50px;
+    left:0px;
+    right:0px;
+    display:flex;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+
+    justify-content:space-between;
+    z-index: 01;
+
+}
+
+
+
+.all{
+    height:40px;
+
+    color: white;
+    background-color:#032d33;
+    width:70px;
+    
+    border:none;
+    font-size: 15px;
+    text-align: center;
+
+
+}
+.all:hover{
+    border: 1px solid white;
+    border-radius: 3px;
+}
+
+.para{
+    margin-top:7px;
+}
+
+
+.car{   height:40px;
+
+    color: white;
+    background-color:#032d33;
+    width:150px;
+  
+    border:none;
+    font-size: 15px;
+    text-align: center;
+
+}
+.car:hover{
+    border: 1px solid white;
+    border-radius: 3px;
+}
+
+.mobile{
+    height:40px;
+    color: white;
+    background-color:#032d33;
+    width:100px;
+    
+    border:none;
+    font-size: 15px;
+    text-align: center;
+
+}
+.mobile:hover{
+    border: 1px solid white;
+    border-radius: 3px;
+}
+
+
+.deal{
+    height:40px;
+    color: white;
+    background-color:#032d33;
+    width:100px;
+    
+    border:none;
+    font-size: 15px;
+    text-align: center;
+
+}
+.deal:hover{
+    border: 1px solid white;
+    border-radius: 3px;
+}
+
+.tv{
+    height:40px;
+    color: white;
+    background-color:#032d33;
+    width:120px;
+
+    border:none;
+    font-size: 15px;
+    text-align: center;
+
+}
+.tv:hover{
+    border: 1px solid white;
+    border-radius: 3px;
+}
+
+.sell{
+    height:40px;  
+    color: white;
+    background-color:#032d33;
+    width:50px;
+    
+    border:none;
+    font-size: 15px;
+    text-align: center;
+
+}
+
+.sell:hover{
+    border: 1px solid white;
+    border-radius: 3px;
+}
+
+.buy{
+    height:40px;   
+    color: white;
+    background-color:#032d33;
+    width:100px;
+
+    border:none;
+    font-size: 15px;
+    text-align: center;
+
+}
+
+.buy:hover{
+    border: 1px solid white;
+    border-radius: 3px;
+}
+
+.gift{
+    height:40px;  
+    color: white;
+    background-color:#032d33;
+    width:100px;
+    border:none;
+    font-size: 15px;
+    text-align: center;
+
+}
+
+.gift:hover{
+    border: 1px solid white;
+    border-radius: 3px;
+}
+
+.idea{
+    height:40px;   
+    color: white;
+    background-color:#032d33;
+    width:100px;
+    border:none;
+    font-size: 15px;
+    text-align: center;
+
+}
+
+.idea:hover{
+    border: 1px solid white;
+    border-radius: 3px;
+}
+
+.new{
+    height:40px;   
+    color: white;
+    background-color:#032d33;
+    width:120px;
+
+    border:none;
+    font-size: 15px;
+    text-align: center;
+
+}
+
+.new:hover{
+    border: 1px solid white;
+    border-radius: 3px;
+}
+
+.basic{
+    height:40px;  
+    color: white;
+    background-color:#032d33;
+    width:120px;
+    
+    border:none;
+    font-size: 15px;
+    text-align: center;
+
+}
+
+.basic:hover{
+    border: 1px solid white;
+    border-radius: 3px;
+}
+
+.health{
+    height:40px;   
+    color: white;
+    background-color:#032d33;
+    width:250px;
+    border:none;
+    font-size: 15px;
+    text-align: center;
+
+}
+
+.health:hover{
+    border: 1px solid white;
+    border-radius: 3px;
+}
+
+
+.hero{
+    height:400px;
+    margin-top:85px;
+    background-image: url(hero_image.jpg);
+    background-size: cover;
+
+
+    display:flex;
+
+  
+    justify-content:center ;
+ 
+
+
+    
+}
+
+
+.c1{
+    height: 40px;
+    width: 80%;
+
+    background-color: white;
+    display: flex;
+
+    align-items: center;
+    justify-content:center ;
+    position:relative;
+    top:260px;
+    border: 2px solid blue;
+    border-radius: 5px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+}
+
+.c1 a{
+    color: #007185;
+    text-decoration: none;
+    
+}
+
+.c1:hover{
+    border: 3px solid yellowgreen;
+}
+.bg{
+    background-color:#e6dce5 ;
+
+
+}
+.shop{
+    display:flex;
+    justify-content: space-evenly;
+  
+
+}
+
+.box{
+    height:300px;
+    width:23%;
+ 
+    background-color: white;
+
+    
+}
+
+h2{
+    position:relative;
+    left:5px;
+    bottom:20px;
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif
+}
+
+.b1back{
+    height:220px;
+    width:90%;
+  
+    position:relative;
+    bottom:30px;
+    left:14px;
+
+
+
+    background-image: url(box6_image.jpg);
+    background-size: cover;
+
+}
+
+.see{
+    position:relative;
+    bottom: 25px;
+    left:10px;
+    text-decoration: none;
+    color:#007185;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+
+}
+
+.see:hover{
+    color:#131921;
+    font-weight: bold;
+
+}
+
+
+
+.b2back{
+    height:220px;
+    width:90%;
+  
+    position:relative;
+    bottom:30px;
+    left:14px;
+
+
+
+    background-image: url(box5_image.jpg);
+    background-size: cover;
+
+}
+
+.b3back{
+    height:220px;
+    width:90%;
+  
+    position:relative;
+    bottom:30px;
+    left:14px;
+
+
+
+    background-image: url(ele.jfif);
+    background-size: cover;
+
+}
+
+.b4back{
+    height:220px;
+    width:90%;
+  
+    position:relative;
+    bottom:30px;
+    left:14px;
+
+
+
+    background-image: url(box2_image.jpg);
+    background-size: cover;
+
+}
+
+.shop1{
+    display:flex;
+    justify-content: space-evenly;
+    background-color:#e6dce5 ;
+    margin-top: 18px;
+
+}
+
+.b5back{
+    height:220px;
+    width:90%;
+  
+    position:relative;
+    bottom:30px;
+    left:14px;
+
+
+
+    background-image: url(box4_image.jpg);
+    background-size: cover;
+
+}
+
+.b6back{
+    height:220px;
+    width:90%;
+  
+    position:relative;
+    bottom:30px;
+    left:14px;
+
+
+
+    background-image: url(box8_image.jpg);
+    background-size: cover;
+
+}
+
+.b7back{
+    height:220px;
+    width:90%;
+  
+    position:relative;
+    bottom:30px;
+    left:14px;
+
+
+
+    background-image: url(box7_image.jpg);
+    background-size: cover;
+
+}
+
+.b8back{
+    height:220px;
+    width:90%;
+  
+    position:relative;
+    bottom:30px;
+    left:14px;
+
+
+
+    background-image: url(Furniture.jfif);
+    background-size: cover;
+
+}
+
+
+.shop2{
+    display:flex;
+    justify-content: space-evenly;
+    background-color:#e6dce5 ;
+    margin-top: 18px;
+
+}
+
+.b9back{
+    height:220px;
+    width:90%;
+  
+    position:relative;
+    bottom:30px;
+    left:14px;
+
+
+
+    background-image: url(educational.jfif);
+    background-size: cover;
+
+}
+
+.b10back{
+    height:220px;
+    width:90%;
+  
+    position:relative;
+    bottom:30px;
+    left:14px;
+
+
+
+    background-image: url(medicine.jfif);
+    background-size: cover;
+
+}
+
+.b11back{
+    height:220px;
+    width:90%;
+  
+    position:relative;
+    bottom:30px;
+    left:14px;
+
+
+
+    background-image: url(Sports.jfif);
+    background-size: cover;
+
+}
+
+.b12back{
+    height:220px;
+    width:90%;
+  
+    position:relative;
+    bottom:30px;
+    left:14px;
+
+
+
+    background-image: url(Garments.jfif);
+    background-size: cover;
+
+}
+
+.shop3{
+    display:flex;
+    justify-content: space-evenly;
+    background-color:#e6dce5 ;
+    margin-top: 18px;
+    margin-bottom: 20px;
+
+}
+
+.b13back{
+    height:220px;
+    width:90%;
+  
+    position:relative;
+    bottom:30px;
+    left:14px;
+
+
+
+    background-image: url(Toys.jfif);
+    background-size: cover;
+
+}
+
+.b14back{
+    height:220px;
+    width:90%;
+  
+    position:relative;
+    bottom:30px;
+    left:14px;
+
+
+
+    background-image: url(Kitchen.jfif);
+    background-size: cover;
+
+}
+
+.b15back{
+    height:220px;
+    width:90%;
+  
+    position:relative;
+    bottom:30px;
+    left:14px;
+
+
+
+    background-image: url(Fitness_Product.jfif);
+    background-size: cover;
+
+}
+
+.b16back{
+    height:220px;
+    width:90%;
+  
+    position:relative;
+    bottom:30px;
+    left:14px;
+
+
+
+    background-image: url(Vehical_Accessories.jfif);
+    background-size: cover;
+
+}
+
+
+.footbef1{
+    margin-left:21px;
+
+    height:110px;
+    width: 1320px;
+    display:flex;
+    align-items: end;
+   
+    background-color: white;
+    margin-bottom: 20px;
+
+}
+
+.footbef1text{
+    margin-bottom: 20px;
+    margin-left:50px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    
+
+}
+
+.btt{
+    height:50px;
+    background-color: #0b4a4a;
+    display:flex;
+    align-item:center;
+    justify-content: center;
+}
+
+.btt:hover{
+    background-color: #3c6e6e;
+
+}
+
+.btttext{
+    margin-top: 15px;
+
+}
+
+#bth{
+    color:white;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    text-decoration: none;
+}
+
+#bth:active{
+    font-weight: 500;
+}
+
+.about{
+    height:400px;
+    background-color: #282c3c;
+    display:flex;
+ 
+
+    justify-content: center;
+    color: #e1ebe8;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+}
+
+.bo1{
+    margin-top: 100px;
+    height:300px;
+    width:200px;
+
+    
+}
+
+.bo2{
+    margin-top: 100px;
+    margin-left: 20px;
+    height:300px;
+    width:200px;
+
+    
+}
+.bo3{
+    margin-top: 100px;
+    margin-left: 20px;
+    height:300px;
+    width:200px;
+
+    
+}
+.bo4{
+    margin-top: 100px;
+    margin-left: 20px;
+    height:300px;
+    width:200px;
+    
+}
+
+.ftlink{
+    margin-top: 35px;
+    color: #cae0da;
+    
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    text-decoration: none;
+
+
+}
+
+.spaceforlinksect{
+    margin-top: 10px;
+}
+.ftlink:hover{
+    text-decoration: underline;
+    color: white;
+}
+
+
+.lastlogo{
+    margin-top: 1px;
+    height: 110px;
+    background-color: #282c3c;
+    display:flex;
+
+    justify-content: center;
+}
+
+.hor{
+    background-color:#3d4257;
+}
+
+
+.logolast{
+    margin-top:30px;
+    margin-left:25px;
+    margin-right:25px;
+    height:40px;
+    width:110px;
+
+    background-image:url(logolast.png) ;
+    background-size: cover;
+
+}
+
+.language{
+    margin-top:30px;
+    margin-left:25px;
+    margin-right:25px;
+    height:40px;
+    width:110px;
+    border:1px solid hsl(164, 26%, 84%); 
+    border-radius: 6px;
+
+}
+
+.Lan2{
+
+    margin-left:5px;
+    Height:40px;
+    width:70px;
+    background-color: #282c3c;
+    color:#cae0da;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    border:none;
+    
+
+   
+}
+
+
+#world{
+    margin-left:10px;
+    color:hsl(164, 26%, 84%);
+    size:15px;
+}
+
+.country{
+    margin-top:30px;
+    background-color: #282c3c;
+    margin-left:25px;
+    margin-right:25px;
+    height:40px;
+    width:110px;
+    border:1px solid hsl(164, 26%, 84%); 
+    border-radius: 6px;
+
+}
+
+.c_name{    
+    text-decoration: none;
+    color:#cae0da;
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    display:inline-block;
+    margin-left:10px;
+
+}
+
+.cnt_margin{
+    margin-top:10px;
+
+
+}
+
+.langmarg{
+    margin-left:20px;
+}
+
+
+.thank{
+    display:flex;
+align-items: center;
+
+    justify-content: center;
+ 
+
+    Height:150px;
+ 
+    
+}
+
+.thanktext{
+    font-family: "Pirata One", system-ui;
+    color:#fbfeff;
+    font-size: 50px;
+    font-weight: 500;
+}
+
+.back{
+    background-image: url(—Pngtree—technological\ sense\ geometric\ line\ simple_932581.jpg);
+    background-size: cover;
+    margin-top: 2px;
+
+
+}
+
+.aboutme{
+    color:white;
+
+}
+
+.aboutmetext{
+    display:flex;
+    
+    justify-content: center;
+    font-family: "Montserrat Alternates", sans-serif;
+      
+    font-size: 30px;
+    font-weight: 700;
+
+}
+
+
+.texto1{
+    display:flex;
+    align-items:center;
+    justify-content: center;
+    font-family: "Exo 2", sans-serif; 
+    font-size: 25px;
+    font-weight: 600;
+    margin-top:50px;
+    color:white;  
+
+}
+.texto{
+    display:flex;
+    align-items:center;
+    justify-content: center;
+    font-family: "Exo 2", sans-serif;
+    font-size: 25px;
+    font-weight: 600;
+    color:rgb(255, 255, 255);  
+
+}
+
+#texto3{
+    font-weight: 800px;
+    color:white;  
+}
+
+.contactmetext{
+    margin-top: 100px;
+    display:flex;
+    align-items:center;
+    justify-content: center;
+    font-family: "Montserrat Alternates", sans-serif;
+    color:white;  
+    font-size: 30px;
+    font-weight: 700;
+
+}
+.texto5{
+    display:flex;
+    align-items:center;
+    justify-content: center;
+    font-family: "Exo 2", sans-serif; 
+    font-size: 25px;
+    font-weight: 600;
+    margin-top:50px;
+    color:white;  
+
+}
+
+.texto5:hover{
+    color:#2dc918;
+
+}
+
+.texto6{
+    display:flex;
+    align-items:center;
+    justify-content: center;
+    font-family: "Exo 2", sans-serif;
+    font-size: 25px;
+    font-weight: 600;
+    color:rgb(255, 255, 255);  
+
+}
+.texto6:hover{
+    color:#2dc918;
+
+}
+
+.texto7{
+    display:flex;
+    align-items:center;
+    justify-content: center;
+    font-family: "Exo 2", sans-serif;
+    font-size: 25px;
+    font-weight: 600;
+    color:rgb(255, 255, 255);  
+
+
+}
+
+.texto7:hover{
+    color:#2dc918;
+
+}
+
+.texto8{
+    display:flex;
+    align-items:center;
+    justify-content: center;
+    font-family: "Exo 2", sans-serif;
+    font-size: 25px;
+    font-weight: 600;
+    color:rgb(255, 255, 255);  
+
+
+}
+
+.texto8:hover{
+    color:#2dc918;
+
+}
+
+.texto9{
+    display:flex;
+    align-items:center;
+    justify-content: center;
+    font-family: "Exo 2", sans-serif;
+    font-size: 25px;
+    font-weight: 600;
+    color:rgb(255, 255, 255); 
+
+
+
+}
+
+.texto9:hover{
+    color:#2dc918;
+
+}
+
+.tomargin{
+    height: 100px;
+}
+
+
